@@ -3,7 +3,7 @@
 ## Project Overview
 - **Subject**: COS30019 - Introduction to AI
 - **Assignment**: Assignment 1 - Research into AI Ethics & Responsible AI
-- **Deadline**: Sunday, 13 April 2025, 11:59 PM (Week 6)
+- **Deadline**: Sunday, 1 March 2026, 11:59 PM (Week 6)
 - **Student ID**: 105507742
 
 ## Research Topic
