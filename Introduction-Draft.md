@@ -1,10 +1,10 @@
 # Introduction Draft (Week 2-3)
 
 ## Status
-- [ ] Outline completed
-- [ ] First draft started
-- [ ] First draft completed
-- [ ] Reviewed by tutor
+- [O] Outline completed
+- [X] First draft started
+- [X] First draft completed
+- [X] Reviewed by tutor
 
 ## Key Issues Identified
 1. Issue 1: [Description]
