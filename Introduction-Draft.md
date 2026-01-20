@@ -1,7 +1,7 @@
 # Introduction Draft (Week 2-3)
 
 ## Status
-- [O] Outline completed
+- [0] Outline completed
 - [X] First draft started
 - [X] First draft completed
 - [X] Reviewed by tutor
