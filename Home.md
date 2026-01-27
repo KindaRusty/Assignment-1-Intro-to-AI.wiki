@@ -7,6 +7,7 @@
 - **Student ID**: 105507742
 
 ## Research Topic
+- Should We Worry About Superintelligence and the Singularity?
 
 ## Progress Tracking
 - Week 2-3: Reading & Introduction
