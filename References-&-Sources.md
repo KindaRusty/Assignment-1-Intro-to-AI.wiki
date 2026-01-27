@@ -18,9 +18,9 @@
 1. [Author/Organization] "Title" - [URL] - [Date accessed]
 2. [Author/Organization] "Title" - [URL] - [Date accessed]
 
-### AI Tools Used
-- ChatGPT: [How to use it]
-- [Other tools]: [Notes]
+### Tools Used
+- Overleaf: Used for writing and formatting the report
+- NotebookLM: Used for research and finding sources
 
 ## Citation Format
 Using: **APA Citation Style**

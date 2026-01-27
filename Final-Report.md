@@ -2,12 +2,12 @@ COS30019 - Introduction to Artificial Intelligence
 
 Assignment 1: Research into AI Ethics & Responsible AI
 
-[Your Full Name]
-Student ID: [Your Student ID]
-Tutor: [Tutor Name]
+Thành Kiên Nguyễn
+Student ID: 105507742
+Tutor: My Nguyễn
 Due Date: Sunday, 13 April 2025
 
-[University Logo - Optional]
+[University Logo]
 
 ## Table of Contents
 1. [Executive Summary](#executive-summary)
@@ -17,7 +17,7 @@ Due Date: Sunday, 13 April 2025
 5. [References](#references)
 
 ## Executive Summary
-The prospect of superintelligent artificial intelligence (AI) systems and the technological singularity—an intelligence explosion where increasingly capable machines recursively design even more intelligent successors—represents one of the most significant questions in contemporary AI ethics and policy. This paper examines whether legitimate concerns about superintelligence and the singularity are substantiated given current evidence, philosophical arguments, and technological trajectories. Through analysis of theoretical frameworks from leading researchers including I.J. Good, David Chalmers, Stuart Russell, and contemporary scholars such as Atoosa Kasirzadeh, the paper identifies two distinct pathways by which AI systems could pose existential risks: decisive scenarios involving sudden superintelligent takeover, and accumulative scenarios involving gradual erosion of societal resilience through cascading AI-induced disruptions. The paper argues that while the precise timeline and mechanisms of superintelligent AI development remain deeply uncertain, both philosophical arguments for intelligence explosion mechanics and contemporary developments in machine learning warrant serious consideration of these risks. Critically, the paper contends that effective governance frameworks and AI alignment research must account for both catastrophic and incremental pathways simultaneously. The analysis reveals fundamental tensions between accelerationist perspectives emphasizing design feasibility and safety-through-deployment arguments against doomerist concerns regarding control loss and misaligned objectives. Drawing on control theory, assistance games, and complex systems analysis, the paper concludes that substantive worry about superintelligence is epistemically justified despite significant uncertainties, particularly given the irreversibility of catastrophic outcomes and the limited window for implementing preventive safeguards. The paper further argues that responsible AI development requires integrating uncertainty about superintelligence timelines and mechanisms into contemporary governance, while treating alignment challenges and value specification as critical research priorities requiring urgent institutional investment.
+The prospect of artificial superintelligence and the technological singularity represents one of the most significant concerns in artificial intelligence research. This essay examines whether humanity should regard superintelligence and the singularity as a threat and whether it should be a serious concern. The research also questions the claim that an artificial general intelligence surpassing human cognitive capabilities could trigger an intelligence explosion through self-improvement or potentially ending human civilization. This paper analyzes the arguments supporting both worried and optimistic perspectives on superintelligence. The research employs a literature review that examines philosophical arguments, technical analysis, and governance frameworks proposed by leading researchers including David Chalmers, Nick Bostrom, Stuart Russell, Eliezer Yudkowsky, and Yann LeCun. The key findings reveal two distinct pathways through which superintelligence could pose existential risks: a decisive pathway involving catastrophic failure scenarios caused by mis-aligned superintelligent systems, and a pathway where compound social and technical risks gradually erode the system resilience. The evidence demonstrates that while superintelligence remains highly uncertain, the control and alignment challenges are technically substantial and merit ongoing research investment. The conclusion suggests that measured concern, coupled with parallel progress on safety mechanisms and governance frameworks, represents a more responsible approach than either dismissing these risks or advocating for an AI development moratorium.
 
 ## Introduction
 [Content to be added]
